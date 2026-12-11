@@ -1,9 +1,0 @@
-# Python bytecode
-__pycache__/
-*.py[cod]
-
-# Code Runner temporary file
-tempCodeRunnerFile.py
-
-# macOS
-.DS_Store
