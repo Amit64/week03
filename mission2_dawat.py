@@ -97,7 +97,7 @@ print("Total Guests:", guests_3)
 
 if guests_3 > capacity:
     extra = guests_3 - capacity
-    print(f"{name}-এ {extra} জন বেশি হয়ে যাচ্ছে ⚠️")
+    print(f"{name}-এ {extra} জন বেশি হয়ে যাচ্ছে ")
 else:
     empty_seats = capacity - guests_3
     print(f"{empty_seats}টা সিট খালি থাকবে")
